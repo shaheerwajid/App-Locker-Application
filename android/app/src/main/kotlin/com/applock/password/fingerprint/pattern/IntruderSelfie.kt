@@ -1,4 +1,4 @@
-package com.example.app_locker
+package com.applock.password.fingerprint.pattern
 
 import androidx.camera.core.CameraSelector
 import androidx.camera.core.ImageCapture

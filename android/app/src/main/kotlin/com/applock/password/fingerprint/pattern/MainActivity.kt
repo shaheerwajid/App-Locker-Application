@@ -1,4 +1,4 @@
-package com.example.app_locker
+package com.applock.password.fingerprint.pattern
 
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.plugins.GeneratedPluginRegistrant
@@ -9,10 +9,10 @@ import android.content.ComponentName
 import android.content.pm.PackageManager
 import android.app.admin.DevicePolicyManager
 import android.content.Context
-import com.example.app_locker.IntruderSelfie
+import com.applock.password.fingerprint.pattern.IntruderSelfie
 
 class MainActivity : FlutterActivity() {
-    private val CHANNEL = "com.example.app_locker/native_bridge"
+    private val CHANNEL = "com.applock.password.fingerprint.pattern/native_bridge"
     private val THEME_CHANNEL = "app.locker/native"
 
     override fun configureFlutterEngine(flutterEngine: FlutterEngine) {
@@ -47,11 +47,11 @@ class MainActivity : FlutterActivity() {
                         return@setMethodCallHandler
                     }
                     val aliases = listOf(
-                        "com.example.app_locker.alias.DefaultAlias",
-                        "com.example.app_locker.alias.CompassAlias",
-                        "com.example.app_locker.alias.CameraAlias",
-                        "com.example.app_locker.alias.ClockAlias",
-                        "com.example.app_locker.alias.CalendarAlias"
+                        "com.applock.password.fingerprint.pattern.alias.DefaultAlias",
+                        "com.applock.password.fingerprint.pattern.alias.CompassAlias",
+                        "com.applock.password.fingerprint.pattern.alias.CameraAlias",
+                        "com.applock.password.fingerprint.pattern.alias.ClockAlias",
+                        "com.applock.password.fingerprint.pattern.alias.CalendarAlias"
                     )
                     val pm = packageManager
                     for (name in aliases) {
@@ -199,7 +199,7 @@ class MainActivity : FlutterActivity() {
         // Theme change channel
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, THEME_CHANNEL).setMethodCallHandler { call, result ->
             if (call.method == "themeChanged") {
-                val intent = Intent("com.example.app_locker.ACTION_CLOSE_LOCK_SCREEN")
+                val intent = Intent("com.applock.password.fingerprint.pattern.ACTION_CLOSE_LOCK_SCREEN")
                 sendBroadcast(intent)
                 result.success(null)
             } else {

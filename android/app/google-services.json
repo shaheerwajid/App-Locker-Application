@@ -1,21 +1,21 @@
 {
   "project_info": {
-    "project_number": "770571662466",
-    "project_id": "app-locker-708bf",
-    "storage_bucket": "app-locker-708bf.firebasestorage.app"
+    "project_number": "566432890018",
+    "project_id": "applocker-c1003",
+    "storage_bucket": "applocker-c1003.firebasestorage.app"
   },
   "client": [
     {
       "client_info": {
-        "mobilesdk_app_id": "1:770571662466:android:5a852dad5660ba7f6a709b",
+        "mobilesdk_app_id": "1:566432890018:android:1cf0973f57cd600180abfb",
         "android_client_info": {
-          "package_name": "com.example.app_locker"
+          "package_name": "com.applock.password.fingerprint.pattern"
         }
       },
       "oauth_client": [],
       "api_key": [
         {
-          "current_key": "AIzaSyArHR8qrJJooNa-Joj42ST_0VRDC_ZbIeY"
+          "current_key": "AIzaSyC_Po7uAMvPe12jxv2toriCYfzmbGeJ-co"
         }
       ],
       "services": {

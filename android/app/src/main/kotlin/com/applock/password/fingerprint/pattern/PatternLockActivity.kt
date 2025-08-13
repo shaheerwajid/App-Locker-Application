@@ -1,11 +1,11 @@
-package com.example.app_locker
+package com.applock.password.fingerprint.pattern
 
 import android.os.Bundle
 import android.view.WindowManager
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.itsxtt.patternlock.PatternLockView
-import com.example.app_locker.IntruderSelfie
+import com.applock.password.fingerprint.pattern.IntruderSelfie
 import androidx.biometric.BiometricManager
 import androidx.biometric.BiometricPrompt
 import androidx.core.content.ContextCompat
@@ -97,7 +97,7 @@ class PatternLockActivity : AppCompatActivity() {
 
     override fun onResume() {
         super.onResume()
-        registerReceiver(closeReceiver, android.content.IntentFilter("com.example.app_locker.ACTION_CLOSE_LOCK_SCREEN"))
+        registerReceiver(closeReceiver, android.content.IntentFilter("com.applock.password.fingerprint.pattern.ACTION_CLOSE_LOCK_SCREEN"))
     }
 
     override fun onPause() {

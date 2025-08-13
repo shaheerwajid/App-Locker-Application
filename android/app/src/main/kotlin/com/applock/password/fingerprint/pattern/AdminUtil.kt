@@ -1,4 +1,4 @@
-package com.example.app_locker
+package com.applock.password.fingerprint.pattern
 
 import android.app.Activity
 import android.app.admin.DevicePolicyManager

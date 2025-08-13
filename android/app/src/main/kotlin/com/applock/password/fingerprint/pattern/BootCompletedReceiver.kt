@@ -1,4 +1,4 @@
-package com.example.app_locker
+package com.applock.password.fingerprint.pattern
 
 import android.content.BroadcastReceiver
 import android.content.Context

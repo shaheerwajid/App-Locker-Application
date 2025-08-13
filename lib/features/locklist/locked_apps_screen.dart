@@ -175,7 +175,9 @@ class _LockedAppsScreenState extends State<LockedAppsScreen> {
   }
 
   Future<List<AppInfo>> _getLaunchableAppsFromPlatform() async {
-    const platform = MethodChannel('com.example.app_locker/native_bridge');
+    const platform = MethodChannel(
+      'com.applock.password.fingerprint.pattern/native_bridge',
+    );
     final List<dynamic> result = await platform.invokeMethod(
       'getLaunchableApps',
     );
@@ -195,7 +197,9 @@ class _LockedAppsScreenState extends State<LockedAppsScreen> {
   }
 
   Future<void> _loadAllAppIcons(List<AppInfo> apps) async {
-    const platform = MethodChannel('com.example.app_locker/native_bridge');
+    const platform = MethodChannel(
+      'com.applock.password.fingerprint.pattern/native_bridge',
+    );
     final Map result = await platform.invokeMethod('getAllAppIcons');
     setState(() {
       _iconCache.clear();
@@ -947,13 +951,17 @@ class _ThemeSelectionScreenState extends State<ThemeSelectionScreen> {
       _selectedTheme = idx;
     });
     // Sync with native SharedPreferences
-    const bridge = MethodChannel('com.example.app_locker/native_bridge');
+    const bridge = MethodChannel(
+      'com.applock.password.fingerprint.pattern/native_bridge',
+    );
     try {
       await bridge.invokeMethod('setThemeIndex', idx);
     } catch (e) {}
 
     // Notify native side to close lock screen if open
-    const platform = MethodChannel('app.locker/native');
+    const platform = MethodChannel(
+      'com.applock.password.fingerprint.pattern/native_bridge',
+    );
     try {
       await platform.invokeMethod('themeChanged');
     } catch (e) {}

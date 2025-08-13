@@ -33,6 +33,10 @@ migrate_working_dir/
 .pub/
 /build/
 
+# Firebase config (do not commit)
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+
 # Symbolication related
 app.*.symbols
 

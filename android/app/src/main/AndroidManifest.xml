@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
-    package="com.example.app_locker">
+    package="com.applock.password.fingerprint.pattern">
     <uses-permission android:name="android.permission.QUERY_ALL_PACKAGES" />
     <uses-permission android:name="android.permission.CAMERA" />
     <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
@@ -16,10 +16,10 @@
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
     <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED" />
     <uses-permission android:name="android.permission.SCHEDULE_EXACT_ALARM" />
-    <application
-        android:label="App Locker"
-        android:name="${applicationName}"
-        android:icon="@mipmap/ic_launcher">
+          <application
+          android:label="AppLocker: Lock Apps"
+          android:name="${applicationName}"
+          android:icon="@mipmap/ic_launcher">
         <activity
             android:name=".MainActivity"
             android:exported="true"
@@ -40,14 +40,14 @@
             android:value="2" />
         <!-- Native foreground locker service -->
         <service
-            android:name="com.example.app_locker.ForegroundLockService"
+            android:name="com.applock.password.fingerprint.pattern.ForegroundLockService"
             android:exported="false"
             android:foregroundServiceType="dataSync"
             android:stopWithTask="false" />
 
         <!-- Receiver to auto-start service on boot -->
         <receiver
-            android:name="com.example.app_locker.BootCompletedReceiver"
+            android:name="com.applock.password.fingerprint.pattern.BootCompletedReceiver"
             android:enabled="true"
             android:exported="false">
             <intent-filter>
@@ -57,7 +57,7 @@
 
         <!-- Lock screen activity shown on top of locked apps -->
         <activity
-            android:name="com.example.app_locker.LockScreenActivity"
+            android:name="com.applock.password.fingerprint.pattern.LockScreenActivity"
             android:theme="@style/Theme.AppLocker.LockScreen"
             android:exported="false"
             android:showWhenLocked="true"
@@ -65,7 +65,7 @@
 
         <!-- Pattern lock activity -->
         <activity
-            android:name="com.example.app_locker.PatternLockActivity"
+            android:name="com.applock.password.fingerprint.pattern.PatternLockActivity"
             android:theme="@style/Theme.AppLocker.LockScreen"
             android:exported="false"
             android:showWhenLocked="true"
@@ -77,7 +77,7 @@
             android:enabled="true"
             android:exported="true"
             android:icon="@mipmap/ic_launcher"
-            android:label="App Locker"
+            android:label="AppLocker: Lock Apps"
             android:targetActivity=".MainActivity">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
@@ -138,7 +138,7 @@
         </activity-alias>
 
         <receiver
-            android:name="com.example.app_locker.AdminReceiver"
+            android:name="com.applock.password.fingerprint.pattern.AdminReceiver"
             android:permission="android.permission.BIND_DEVICE_ADMIN"
             android:exported="true">
             <meta-data

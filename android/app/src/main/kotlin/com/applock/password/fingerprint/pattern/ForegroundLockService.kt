@@ -1,4 +1,4 @@
-package com.example.app_locker
+package com.applock.password.fingerprint.pattern
 
 import android.app.*
 import android.content.Context
@@ -247,7 +247,7 @@ class ForegroundLockService : Service() {
     companion object {
         const val PREF_LOCKED_APPS = "locked_apps"
         const val EXTRA_REFRESH_LIST = "refresh_locked_list"
-        const val ACTION_UNLOCKED = "com.example.app_locker.UNLOCKED"
+        const val ACTION_UNLOCKED = "com.applock.password.fingerprint.pattern.UNLOCKED"
         const val EXTRA_PACKAGE = "package"
     }
 } 
