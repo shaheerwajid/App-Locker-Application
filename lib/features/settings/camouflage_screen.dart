@@ -8,27 +8,27 @@ class CamouflageScreen extends StatelessWidget {
 
   final List<_AliasOption> _options = const [
     _AliasOption(
-      alias: 'com.example.app_locker.alias.DefaultAlias',
+      alias: 'com.applock.password.fingerprint.pattern.alias.DefaultAlias',
       label: 'Default',
       iconData: Icons.lock,
     ),
     _AliasOption(
-      alias: 'com.example.app_locker.alias.CompassAlias',
+      alias: 'com.applock.password.fingerprint.pattern.alias.CompassAlias',
       label: 'Compass',
       iconData: Icons.explore,
     ),
     _AliasOption(
-      alias: 'com.example.app_locker.alias.CameraAlias',
+      alias: 'com.applock.password.fingerprint.pattern.alias.CameraAlias',
       label: 'Camera',
       iconData: Icons.camera_alt,
     ),
     _AliasOption(
-      alias: 'com.example.app_locker.alias.ClockAlias',
+      alias: 'com.applock.password.fingerprint.pattern.alias.ClockAlias',
       label: 'Clock',
       iconData: FontAwesomeIcons.solidClock,
     ),
     _AliasOption(
-      alias: 'com.example.app_locker.alias.CalendarAlias',
+      alias: 'com.applock.password.fingerprint.pattern.alias.CalendarAlias',
       label: 'Calendar',
       iconData: FontAwesomeIcons.solidCalendar,
     ),
